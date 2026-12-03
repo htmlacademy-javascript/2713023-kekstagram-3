@@ -1,8 +1,8 @@
-function checkStringLength(string, maxLength) {
+export function checkStringLength(string, maxLength) {
   return string.length <= maxLength;
 }
 
-function isPalindrome(string) {
+export function isPalindrome(string) {
   const normalized = string.replaceAll(' ', '').toLowerCase();
   let reversed = '';
 
