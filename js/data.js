@@ -58,6 +58,6 @@ const createPhoto = (_, index) => {
   };
 };
 
-const generatePhotos = () => Array.from({ length: 25 }, createPhoto);
+export const generatePhotos = () => Array.from({ length: 25 }, createPhoto);
 
 generatePhotos();
